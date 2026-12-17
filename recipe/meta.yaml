@@ -3,7 +3,7 @@
 
 package:
   name: r-errorist
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f0f74baf15ae78eea63ebe9b7551acd29341ed2f6cba1aa70beb9b8098b1cb43
 
 build:
-  number: 1
+  number: 2
   noarch: generic
 
   rpaths:
